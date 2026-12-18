@@ -146,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/piyushpatil13927-svg/LeetCode-Solved-Problems/tree/master/0035-search-insert-position) |
 | [0040-combination-sum-ii](https://github.com/piyushpatil13927-svg/LeetCode-Solved-Problems/tree/master/0040-combination-sum-ii) |
 | [0046-permutations](https://github.com/piyushpatil13927-svg/LeetCode-Solved-Problems/tree/master/0046-permutations) |
+| [0055-jump-game](https://github.com/piyushpatil13927-svg/LeetCode-Solved-Problems/tree/master/0055-jump-game) |
 | [0066-plus-one](https://github.com/piyushpatil13927-svg/LeetCode-Solved-Problems/tree/master/0066-plus-one) |
 | [0073-set-matrix-zeroes](https://github.com/piyushpatil13927-svg/LeetCode-Solved-Problems/tree/master/0073-set-matrix-zeroes) |
 | [0084-largest-rectangle-in-histogram](https://github.com/piyushpatil13927-svg/LeetCode-Solved-Problems/tree/master/0084-largest-rectangle-in-histogram) |
@@ -225,6 +226,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/piyushpatil13927-svg/LeetCode-Solved-Problems/tree/master/0005-longest-palindromic-substring) |
+| [0055-jump-game](https://github.com/piyushpatil13927-svg/LeetCode-Solved-Problems/tree/master/0055-jump-game) |
 | [0118-pascals-triangle](https://github.com/piyushpatil13927-svg/LeetCode-Solved-Problems/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/piyushpatil13927-svg/LeetCode-Solved-Problems/tree/master/0119-pascals-triangle-ii) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/piyushpatil13927-svg/LeetCode-Solved-Problems/tree/master/0124-binary-tree-maximum-path-sum) |
@@ -512,6 +514,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0055-jump-game](https://github.com/piyushpatil13927-svg/LeetCode-Solved-Problems/tree/master/0055-jump-game) |
 | [0680-valid-palindrome-ii](https://github.com/piyushpatil13927-svg/LeetCode-Solved-Problems/tree/master/0680-valid-palindrome-ii) |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/piyushpatil13927-svg/LeetCode-Solved-Problems/tree/master/2144-minimum-cost-of-buying-candies-with-discount) |
 ## Euclidean Algorithm
